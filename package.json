@@ -9,6 +9,8 @@
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
+    "ag-grid-enterprise": "^34.3.1",
+    "ag-grid-vue3": "^34.3.1",
     "vue": "^3.2.13"
   },
   "devDependencies": {
