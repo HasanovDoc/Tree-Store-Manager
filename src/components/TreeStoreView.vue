@@ -228,8 +228,6 @@ const {
   removeItem,
   updateItem,
   initialize,
-  safeAddItem,
-  safeUpdateItem,
   exportToJSON: exportTree,
   importFromJSON: importTree,
 } = useTree();
@@ -540,7 +538,7 @@ const handleSave = async (item: TreeItem) => {
     isProcessing.value = true;
     
     if (isEditMode.value) {
-      await safeUpdateItem(item);
+      await updateItem(item);
       showNotification('Элемент успешно обновлен', 'success');
     } else {
       await addItem(item);
