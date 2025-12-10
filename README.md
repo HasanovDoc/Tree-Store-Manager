@@ -1,29 +1,30 @@
-# tree-store-manager
+# 🌳 TreeStore — высокопроизводительное древовидное хранилище + Vue-компонент
 
-## Project setup
-```
-npm install
-```
+TreeStore — это лёгкое и очень быстрое древовидное хранилище, написанное на TypeScript.  
+Оно оптимизировано для работы с большими объёмами данных и предоставляет полный набор операций для работы с деревом: доступ к детям, потомкам, родителям, перемещение узлов, удаление, обновление и сериализацию.
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+Проект включает:
 
-### Compiles and minifies for production
-```
-npm run build
-```
+- **TreeStore.ts** — оптимизированный класс хранилища  
+- **TreeStoreView.vue** — компонент таблицы на Vue 3  
+- **Юнит-тесты** на Vitest  
+- **Импорт JSON** и визуализация дерева
 
-### Run your unit tests
-```
-npm run test:unit
-```
+---
 
-### Lints and fixes files
-```
-npm run lint
-```
+## ✨ Возможности TreeStore
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+- ⚡ Мгновенный доступ по `id` — используется `Map`  
+- 🌲 Получение:
+  - детей  
+  - всех потомков  
+  - всех родителей  
+- ➕ Добавление узлов  
+- ✏ Перемещение между родителями  
+- ❌ Удаление узла вместе со всей веткой  
+- 📊 Плоское представление дерева (`getFlattenedItems`)  
+- 🔄 Экспорт / импорт JSON  
+- 🧪 Покрыт юнит-тестами  
+
+---
+
