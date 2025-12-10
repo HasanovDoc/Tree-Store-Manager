@@ -57,6 +57,7 @@ export class TreeStore implements TreeStoreMethods {
       const c = this.items.get(cid);
       if (c) out.push(c);
     }
+    // out.sort((a, b) => (a.id > b.id ? 1 : -1));
     return out;
   }
 

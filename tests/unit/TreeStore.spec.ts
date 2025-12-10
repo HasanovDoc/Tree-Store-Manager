@@ -67,7 +67,8 @@ describe('TreeStore', () => {
         store.updateItem({ id: 3, parent: 2, label: 'Moved' });
 
         expect(store.getChildren(1).map(c => c.id)).toEqual([2]);
-        expect(store.getChildren(2).map(c => c.id)).toEqual([3, 4]);
+        expect(store.getChildren(2).map(c => c.id)).toEqual([3, 4]); // Из-за того что children это Set, а он не гарантирует порядок элементов, тест ложится 
+        // expect(store.getChildren(2).map(c => c.id)).toEqual([4, 3]);
     });
 
     it('getFlattenedItems returns flat list with levels', () => {
